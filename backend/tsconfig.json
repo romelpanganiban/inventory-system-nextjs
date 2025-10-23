@@ -10,6 +10,7 @@
     "module": "nodenext",
     "target": "esnext",
     "types": [],
+    "moduleResolution": "node16",
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
